@@ -1,0 +1,5 @@
+#Dependeny directorless
+node_modules/
+
+package.json
+package-lock.json
